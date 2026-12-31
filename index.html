@@ -1,73 +1,174 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Find out when and where ACCESS, an evening of worship by CBIM, meets next.">
-<meta name="theme-color" content="#301b32">
-<title>ACCESS | An evening of worship</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBIM | ACCESS — Coming Back Initiative Movement</title>
+<meta name="description" content="CBIM ACCESS: a Kingdom Minstrels worship experience. Presence before performance. Oneness before spotlight. Excellence as stewardship. Worship as encounter.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f8f0e7;color:#301b32;font:1rem/1.58 system-ui,sans-serif}header{background:#301b32;color:#fff6ec;padding:clamp(3.7rem,10vw,7rem) 1.25rem clamp(4.3rem,11vw,8rem)}.wrap{width:min(100%,42rem);margin-inline:auto}header .eyebrow{color:#f4ca9d}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;margin:0}h1{font-size:clamp(3.25rem,14vw,7rem);letter-spacing:.015em}h2{font-size:clamp(1.8rem,6vw,2.8rem)}p{margin:.6rem 0 0}.eyebrow{font-size:.79rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;margin:0 0 .8rem}.tagline{font-size:clamp(1.1rem,4vw,1.45rem);margin:.75rem 0 0}main{padding:0 1.25rem 2rem}.card{margin-top:-2rem;padding:clamp(1.3rem,5vw,2.5rem);background:#fffaf4;border:1px solid #e6d4c5;border-radius:1.1rem;box-shadow:0 12px 30px #301b3210;overflow-wrap:anywhere}dl{margin:1.35rem 0 0}dl div+div{margin-top:.8rem}dt{font-weight:750}dd{margin:0}.button{display:inline-block;margin-top:1.4rem;padding:.68rem 1.1rem;background:#542e50;color:#fff;border-radius:.45rem;font-weight:700;text-decoration:none}.button:hover{text-decoration:underline}.button:focus-visible{outline:3px solid #301b32;outline-offset:4px}[hidden]{display:none!important}footer{padding:0 1.25rem 1.5rem;color:#624c60;font-size:.9rem}
-.copyright{font-size:.82rem;margin:.15rem 0 0}
-</style>
-</head>
-<body>
-<header><div class="wrap"><p class="eyebrow">A gathering by CBIM</p><h1>ACCESS</h1><p class="tagline">An evening of worship</p></div></header>
-<main><section class="wrap card" aria-labelledby="event-title">
-<p class="eyebrow">Upcoming event</p>
-<h2 id="event-title">Next gathering to be announced</h2>
+:root{--plum:#301b32;--plum2:#542e50;--cream:#f8f0e7;--paper:#fffaf4;--gold:#f4ca9d;--ink:#2b1a2e;--muted:#6b5568}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:1rem/1.65 system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#301b32f2;color:#fff6ec;backdrop-filter:blur(8px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{font-family:Georgia,serif;font-size:1.5rem;letter-spacing:.08em}.logo small{display:block;font:600 .62rem system-ui;letter-spacing:.18em;color:var(--gold)}
+.links{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.92rem}.links a{text-decoration:none;opacity:.92}.links a:hover{opacity:1;text-decoration:underline}
+.hero{position:relative;color:white;background:var(--plum)}
+.hero img{width:100%;height:min(88vh,760px);object-fit:cover;display:block;filter:brightness(.62)}
+.hero-text{position:absolute;inset:auto 0 0;padding:4rem 0 3.5rem;background:linear-gradient(transparent,#301b32e6)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--gold)}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:.4rem 0 1rem}
+h1{font-size:clamp(3.4rem,10vw,7.5rem)}h2{font-size:clamp(2.2rem,5vw,3.6rem)}h3{font-size:1.45rem}
+.lead{font-size:clamp(1.1rem,2.4vw,1.45rem);max-width:46rem}
+.btn{display:inline-block;margin:.8rem .6rem 0 0;padding:.8rem 1.25rem;border-radius:999px;background:var(--gold);color:var(--plum);font-weight:800;text-decoration:none}
+.btn.ghost{background:transparent;color:white;border:1px solid #ffffffaa}
+section{padding:4.5rem 0}.alt{background:var(--paper)}.dark{background:var(--plum);color:#fff6ec}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.6rem}
+.card{background:white;border:1px solid #e6d4c5;border-radius:1.1rem;padding:1.4rem;box-shadow:0 10px 28px #301b3212}
+.dark .card{background:#ffffff12;border-color:#ffffff2a;color:#fff6ec}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:1.2rem}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;text-align:center}
+.pillars div{padding:1.4rem;border-top:3px solid var(--gold);background:#ffffff10}
+ol.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+ol.steps li{background:white;border-radius:1rem;padding:1.4rem;border:1px solid #e6d4c5}
+blockquote{font-family:Georgia,serif;font-size:clamp(1.5rem,3.5vw,2.4rem);line-height:1.35;margin:0}
+details{background:white;border:1px solid #e6d4c5;border-radius:.9rem;padding:1rem 1.2rem;margin:.7rem 0}
+summary{font-weight:800;cursor:pointer}
+footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(--gold)}
+.small{color:var(--muted);font-size:.92rem}.dark .small{color:#d8c2d4}
+@media(max-width:760px){.split{grid-template-columns:1fr}.links{display:none}.hero img{height:72vh}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="logo" href="#top" style="text-decoration:none">CBIM<small>COMING BACK INITIATIVE MOVEMENT</small></a>
+<div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#team">Team</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
+
+<div class="hero" id="top"><img src="assets/hero.webp" alt="Worship singers and band leading a room in worship">
+<div class="hero-text"><div class="wrap"><p class="eyebrow">Coming Back Initiative Movement</p>
+<h1>CBIM</h1>
+<p class="lead" style="font-family:Georgia,serif;font-size:clamp(1.6rem,4vw,2.6rem)">Presence before performance.</p>
+<p class="lead">Gifted singers, musicians and creatives gathered as one corporate vessel, creating worship where spiritual depth and exceptional excellence lead people beyond performance into encounter.</p>
+<a class="btn" href="#events">ACCESS gathering</a><a class="btn ghost" href="#partner">Partner with us</a>
+</div></div></div>
+
+<section class="dark"><div class="wrap"><div class="pillars">
+<div><h3>Presence</h3><p>Before performance</p></div><div><h3>Oneness</h3><p>Before spotlight</p></div>
+<div><h3>Excellence</h3><p>As stewardship</p></div><div><h3>Worship</h3><p>As encounter</p></div></div></div></section>
+
+<section id="vision"><div class="wrap split"><div>
+<p class="eyebrow">Who we are</p><h2>One sound. One assignment.</h2>
+<p>COMING BACK is built around singers, instrumentalists, music directors, creatives and ministry servants who have embraced more than a musical role. They are ministers and minstrels in the Kingdom of Heaven.</p>
+<p>Every detail, from prayer and repertoire to sound, transitions, visuals, hospitality and follow up, should communicate intentionality.</p>
+</div><img src="assets/rehearsal.webp" alt="Musicians rehearsing together"></div>
+<div class="wrap grid">
+<article class="card"><p class="eyebrow">Vision</p><h3>Turn attention to God</h3><p>To express worship to God with exceptional excellence, profound oneness, spiritual depth, and a corporate sound that turns attention from personalities toward God.</p></article>
+<article class="card"><p class="eyebrow">Mission</p><h3>Skillful, intentional worship</h3><p>To bring great voices and musicians into the same room to worship God skillfully and intentionally, without dependence on a single headliner, using contemporary music, creativity and multiple genres as a bridge for worship, evangelism and spiritual encounter.</p></article>
+<article class="card"><p class="eyebrow">Concept</p><h3>Heavenly encounter</h3><p>To create heavenly encounter experiences through a unified company of called and skillful ministers, where creative excellence awakens wonder but the presence of God remains the center.</p></article>
+</div></section>
+
+<section class="alt"><div class="wrap"><p class="eyebrow">Ministry philosophy</p><h2>What guides us</h2><div class="grid">
+<div class="card"><h3>Presence before performance</h3><p>Technical quality matters, but it serves spiritual purpose rather than replacing it.</p></div>
+<div class="card"><h3>Oneness before spotlight</h3><p>One sound and one assignment, even when individual ministers carry different moments.</p></div>
+<div class="card"><h3>Excellence as stewardship</h3><p>Rehearsal, arrangement, sound, lighting, timing and hospitality reflect honor and disciplined preparation.</p></div>
+<div class="card"><h3>Character with skill</h3><p>Humility, consistency, teachability, conviction and spiritual responsibility sustain the ministry.</p></div>
+<div class="card"><h3>Creativity with purpose</h3><p>Genre, visuals, medleys, original music and production are tools for reaching people.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">Objectives</p><h2>What we are building</h2><div class="grid">
+<div class="card">Prepare physically through rehearsals, musical direction, arrangement, production planning and technical run throughs.</div>
+<div class="card">Prepare spiritually through prayer, Scripture study, retreats, consecration and team alignment.</div>
+<div class="card">Build a community of young, gifted voices who choose corporate worship over individual spotlight.</div>
+<div class="card">Shift audience culture from waiting for a main artist toward engaging the entire worship journey.</div>
+<div class="card">Spread the love of Jesus through professional contemporary music, creativity and multiple genres.</div>
+<div class="card">Develop a repeatable standard of excellence that grows stronger from event to event.</div>
+</div></div></section>
+
+<section class="dark" id="experience"><div class="wrap"><p class="eyebrow">The experience</p><h2>Curated, then spontaneous</h2>
+<p class="lead">Events may run every two or three months for one to three hours. Prepared excellence opens intentionally into prayer, free worship and response.</p>
+<ol class="steps" style="color:var(--ink)">
+<li><h3>1. Arrival</h3><p>Instrumental atmosphere, Scripture and theme visuals, hospitality, quiet prayer.</p></li>
+<li><h3>2. Opening</h3><p>Welcome, Scripture, prayer and theme direction.</p></li>
+<li><h3>3. Curated ministrations</h3><p>Collective vocals, medleys, original songs and creative arrangements.</p></li>
+<li><h3>4. Transition</h3><p>Reduced scripting, repeated refrains, instrumental sensitivity, room participation.</p></li>
+<li><h3>5. Response</h3><p>Repentance, surrender, prayer and renewed devotion.</p></li>
+<li><h3>6. Closing</h3><p>Next steps, partnership, prayer support and follow up.</p></li></ol>
+</div></section>
+
+<section><div class="wrap split"><img src="assets/prayer.webp" alt="People in intimate worship and prayer"><div>
+<p class="eyebrow">Distinctives</p><h2>Not a conventional concert</h2>
+<p><strong>Collective ministry:</strong> at least five singers as a unified vocal body.</p>
+<p><strong>A steady musical core:</strong> precision, sensitivity, dynamics and transitions developed over time.</p>
+<p><strong>Themed journeys:</strong> Scripture shapes songs, prayers, creative direction and response.</p>
+<p><strong>Accessible evangelism:</strong> contemporary sound welcomes people first drawn by music into encounter with Jesus.</p>
+</div></div></section>
+
+<section class="alt" id="events"><div class="wrap"><p class="eyebrow">ACCESS · The gathering</p><h2 id="event-title">Next gathering to be announced</h2>
 <p id="wait-note">Check back here for the date, time and location of the next ACCESS gathering.</p>
-<dl id="event-details" hidden>
-<div><dt>Date</dt><dd id="event-date"></dd></div>
-<div><dt>Time</dt><dd id="event-time"></dd></div>
-<div><dt>Location</dt><dd id="event-location"></dd></div>
-</dl>
-<p id="event-note" hidden></p>
-<a id="rsvp" class="button" hidden>RSVP for this event</a>
-</section></main>
-<footer><div class="wrap">CBIM · Coming Back Initiative Movement<!-- Set this to the first publication year before launch. --><p class="copyright">© 2026 CBIM. All rights reserved.</p></div></footer>
+<dl id="event-details" hidden><div><dt><strong>Date</strong></dt><dd id="event-date"></dd></div>
+<div><dt><strong>Time</strong></dt><dd id="event-time"></dd></div>
+<div><dt><strong>Location</strong></dt><dd id="event-location"></dd></div></dl>
+<p id="event-note" hidden></p><a id="rsvp" class="btn" hidden>RSVP for this event</a>
+<div class="grid"><article class="card"><p class="eyebrow">Pilot theme</p><h3>COMING BACK · Psalm 51</h3>
+<p>A return to God in humility, repentance, mercy, cleansing and renewed worship. Not merely guilt, but movement back toward mercy, a renewed spirit, restored joy and a life that can worship again.</p></article>
+<article class="card"><h3>The invitation</h3><p>Recognize distance, distraction or weariness, and come close again.</p></article>
+<article class="card"><h3>Restore the joy</h3><p>Hope, gratitude, restored intimacy and renewed confidence in God.</p></article>
+<article class="card"><h3>A renewed sound</h3><p>A room responding together, not spectators watching ministers.</p></article></div>
+</div></section>
+
+<section id="team"><div class="wrap"><p class="eyebrow">Team culture</p><h2>Gift, conviction, character</h2>
+<div class="grid">
+<div class="card"><h3>Core ministers</h3><p>The recurring singers and ministers who carry identity and culture.</p></div>
+<div class="card"><h3>Resident band</h3><p>Musicians rehearsing and growing as one musical unit.</p></div>
+<div class="card"><h3>Music director</h3><p>Repertoire, arrangements, keys, medleys, rehearsals and transitions.</p></div>
+<div class="card"><h3>Prayer team</h3><p>Prayer rhythms, Scripture focus, retreats and spiritual preparation.</p></div>
+<div class="card"><h3>Production</h3><p>Sound, stage, lighting, visuals, playback and recording.</p></div>
+<div class="card"><h3>Guest experience</h3><p>Welcome, seating, testimonies, prayer contacts and follow up.</p></div>
+</div>
+<p style="margin-top:1.5rem"><strong>Expectations:</strong> calling, skill, consistency, humility, teachability and unity.</p>
+</div></section>
+
+<section class="dark" id="partner"><div class="wrap"><p class="eyebrow">Partnership</p><h2>Build with us</h2>
+<p class="lead">Partner through prayer, venues, production, media, hospitality, finance, church collaboration, or by serving with your gift.</p>
+<div class="grid">
+<div class="card"><h3>Pray</h3><p>Cover the team, the room and every person who walks in.</p></div>
+<div class="card"><h3>Host</h3><p>Churches and venues that share the emphasis on worship, excellence and depth.</p></div>
+<div class="card"><h3>Serve</h3><p>Singers, musicians, production, communications, logistics and guest experience.</p></div>
+<div class="card"><h3>Give</h3><p>Support rehearsals, production, hospitality and future gatherings.</p></div>
+</div>
+<p><a class="btn" href="mailto:elivejohn95@gmail.com?subject=CBIM%20ACCESS%20Partnership">Start a partnership conversation</a></p>
+</div></section>
+
+<section><div class="wrap"><p class="eyebrow">Future expressions</p><h2>Growth without losing the center</h2>
+<div class="grid"><div class="card">Quarterly or bi monthly themed worship encounters.</div>
+<div class="card">Live session recordings, collaborative singles and themed medleys.</div>
+<div class="card">Minstrel development for younger singers and musicians.</div>
+<div class="card">Prayer and music retreats between major events.</div>
+<div class="card">Partnership events with churches and ministries.</div>
+<div class="card">Expansion only after culture, leadership and systems are stable.</div></div>
+<blockquote style="margin-top:2.5rem">“Excellence creates attention, but encounter redirects that attention to God. The platform may grow; the center must not move.”</blockquote>
+</div></section>
+
+<section class="alt"><div class="wrap"><p class="eyebrow">Questions</p><h2>FAQ</h2>
+<details><summary>Is ACCESS a concert?</summary><p>No. Music and excellence draw the room, but the journey leads toward participation, reflection, surrender and encounter.</p></details>
+<details><summary>How often are gatherings?</summary><p>The concept is built for gatherings every two or three months, running about one to three hours.</p></details>
+<details><summary>Is admission free?</summary><p>The pilot concept is free with limited entry and registration. Confirmed details will appear in Events above.</p></details>
+<details><summary>Can I join the team?</summary><p>Yes, through partnership conversation. Calling, skill, consistency, humility, teachability and unity matter.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Come back with us</h2>
+<p>For partnership, hosting, serving or event questions, email <a href="mailto:elivejohn95@gmail.com">elivejohn95@gmail.com</a>.</p>
+</div></section>
+
+<footer><div class="wrap"><p><strong>CBIM</strong> · Coming Back Initiative Movement</p>
+<p>Presence · Oneness · Excellence · Encounter</p>
+<p class="small">© 2026 CBIM. All rights reserved.</p></div></footer>
+
 <script id="access-config" type="application/json">
-{
-  "published": false,
-  "title": "",
-  "date": "",
-  "timeEastern": "",
-  "location": "",
-  "note": "",
-  "rsvpUrl": ""
-}
+{"published":false,"title":"","date":"","timeEastern":"","location":"","note":"","rsvpUrl":""}
 </script>
 <script>
-(() => {
-  const el = id => document.getElementById(id);
-  let config;
-  try { config = JSON.parse(el('access-config').textContent); }
-  catch { return; }
-  if (!config || config.published !== true) return;
-  const clean = value => typeof value === 'string' ? value.trim() : '';
-  const date = clean(config.date);
-  const time = clean(config.timeEastern);
-  const location = clean(config.location);
-  if (!date || !time || !location) return;
-  el('event-title').textContent = clean(config.title) || 'Next ACCESS gathering';
-  el('event-date').textContent = date;
-  el('event-time').textContent = time + ' Eastern time';
-  el('event-location').textContent = location;
-  el('wait-note').hidden = true;
-  el('event-details').hidden = false;
-  const note = clean(config.note);
-  if (note) {
-    el('event-note').textContent = note;
-    el('event-note').hidden = false;
-  }
-  try {
-    const url = new URL(clean(config.rsvpUrl));
-    if (url.protocol === 'https:' && !url.username && !url.password) {
-      el('rsvp').href = url.href;
-      el('rsvp').hidden = false;
-    }
-  } catch { /* RSVP is optional. */ }
-})();
-</script>
-</body>
-</html>
+(()=>{const el=id=>document.getElementById(id);let c;try{c=JSON.parse(el('access-config').textContent)}catch{return}
+if(!c||c.published!==true)return;const clean=v=>typeof v==='string'?v.trim():'';
+const date=clean(c.date),time=clean(c.timeEastern),loc=clean(c.location);if(!date||!time||!loc)return;
+el('event-title').textContent=clean(c.title)||'Next ACCESS gathering';el('event-date').textContent=date;
+el('event-time').textContent=time+' Eastern time';el('event-location').textContent=loc;
+el('wait-note').hidden=true;el('event-details').hidden=false;
+if(clean(c.note)){el('event-note').textContent=clean(c.note);el('event-note').hidden=false}
+try{const u=new URL(clean(c.rsvpUrl));if(u.protocol==='https:'){el('rsvp').href=u.href;el('rsvp').hidden=false}}catch{}})();
+</script></body></html>
