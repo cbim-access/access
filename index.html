@@ -104,7 +104,7 @@ header{background:linear-gradient(90deg,rgba(36,16,47,.48),rgba(74,32,96,.30))!i
 .card{color:#2b1035}
 .eyebrow{color:#2b1035!important}
 section.reveal{opacity:.55;filter:blur(1.5px)}
-</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2b1035"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
+#music,#merch{padding-left:1.5rem;padding-right:1.5rem;box-sizing:border-box}</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2b1035"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
 <header><div class="wrap"><nav><a class="logo" href="#top" style="text-decoration:none">CBIM<small>COMING BACK INITIATIVE MOVEMENT</small></a>
 <div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#portal">My ACCESS</a><a href="#feedback">Feedback</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
 
@@ -229,12 +229,12 @@ formatCode(document.getElementById('guest-code'));formatCode(document.getElement
 
 </div></section>
 <section id="music" class="reveal"><p class="eyebrow">Music</p><h2>Available now.</h2><p><a class="btn" href="https://open.spotify.com/search/John%20Elive">Spotify</a> <a class="btn" href="https://music.youtube.com/search?q=John+Elive">YouTube Music</a> <a class="btn" href="https://www.deezer.com/search/John%20Elive">Deezer</a> <a class="btn" href="https://music.apple.com/search?term=John%20Elive">Apple Music</a></p>
-<h3>Unreleased</h3><p>Which do you connect with more?</p><p><button class="btn poll" data-v="GRACE">GRACE</button> <button class="btn poll" data-v="Coming next">Coming next</button></p><canvas id="pie" width="220" height="220"></canvas><p id="poll-msg"></p></section>
+</section>
 <section id="merch" class="reveal"><p class="eyebrow">Merch</p><h2>Free for a few attendees. Available to buy.</h2><div class="grid">
 <article class="card"><img src="assets/merch-wristband.jpg" style="width:100%;border-radius:1rem"><h3>Wristband</h3></article>
 <article class="card"><img src="assets/merch-tee.jpg" style="width:100%;border-radius:1rem"><h3>Tee</h3></article>
 <article class="card"><img src="assets/merch-hoodie.jpg" style="width:100%;border-radius:1rem"><h3>Hoodie</h3></article></div></section>
-<script>function drawPie(){let a=+localStorage.getItem('poll-grace')||0,b=+localStorage.getItem('poll-next')||0,t=a+b||1,c=document.getElementById('pie').getContext('2d');c.clearRect(0,0,220,220);c.fillStyle='#d4af37';c.beginPath();c.moveTo(110,110);c.arc(110,110,100,0,6.283*a/t);c.fill();c.fillStyle='#2b1035';c.beginPath();c.moveTo(110,110);c.arc(110,110,100,6.283*a/t,6.283);c.fill();document.getElementById('poll-msg').textContent='GRACE '+Math.round(100*a/t)+'% • Coming next '+Math.round(100*b/t)+'%'}document.querySelectorAll('.poll').forEach(x=>x.onclick=()=>{let k=x.dataset.v=='GRACE'?'poll-grace':'poll-next';localStorage.setItem(k,(+localStorage.getItem(k)||0)+1);drawPie();location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('Unreleased poll')+'&body='+encodeURIComponent('I connect with: '+x.dataset.v)});drawPie();</script><section id="feedback"><div class="wrap"><p class="eyebrow">Tell us</p><h2>Event feedback</h2>
+<section id="feedback"><div class="wrap"><p class="eyebrow">Tell us</p><h2>Event feedback</h2>
 <p class="lead">Use your connect card code. No name needed. What did God do, and how can we serve you better next time?</p>
 <form id="feedback-form" style="display:grid;gap:1rem;max-width:720px">
 <input id="fb-code" placeholder="Guest code e.g. A-027" required style="padding:1rem;font-weight:900;text-transform:uppercase;border:3px solid var(--plum)">
