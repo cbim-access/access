@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find out when and where ACCESS, an evening of worship by CBIM, meets next.">
+<meta name="theme-color" content="#301b32">
+<title>ACCESS | An evening of worship</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f0e7;color:#301b32;font:1rem/1.58 system-ui,sans-serif}header{background:#301b32;color:#fff6ec;padding:clamp(3.7rem,10vw,7rem) 1.25rem clamp(4.3rem,11vw,8rem)}.wrap{width:min(100%,42rem);margin-inline:auto}header .eyebrow{color:#f4ca9d}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;margin:0}h1{font-size:clamp(3.25rem,14vw,7rem);letter-spacing:.015em}h2{font-size:clamp(1.8rem,6vw,2.8rem)}p{margin:.6rem 0 0}.eyebrow{font-size:.79rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;margin:0 0 .8rem}.tagline{font-size:clamp(1.1rem,4vw,1.45rem);margin:.75rem 0 0}main{padding:0 1.25rem 2rem}.card{margin-top:-2rem;padding:clamp(1.3rem,5vw,2.5rem);background:#fffaf4;border:1px solid #e6d4c5;border-radius:1.1rem;box-shadow:0 12px 30px #301b3210;overflow-wrap:anywhere}dl{margin:1.35rem 0 0}dl div+div{margin-top:.8rem}dt{font-weight:750}dd{margin:0}.button{display:inline-block;margin-top:1.4rem;padding:.68rem 1.1rem;background:#542e50;color:#fff;border-radius:.45rem;font-weight:700;text-decoration:none}.button:hover{text-decoration:underline}.button:focus-visible{outline:3px solid #301b32;outline-offset:4px}[hidden]{display:none!important}footer{padding:0 1.25rem 1.5rem;color:#624c60;font-size:.9rem}
+.copyright{font-size:.82rem;margin:.15rem 0 0}
+</style>
+</head>
+<body>
+<header><div class="wrap"><p class="eyebrow">A gathering by CBIM</p><h1>ACCESS</h1><p class="tagline">An evening of worship</p></div></header>
+<main><section class="wrap card" aria-labelledby="event-title">
+<p class="eyebrow">Upcoming event</p>
+<h2 id="event-title">Next gathering to be announced</h2>
+<p id="wait-note">Check back here for the date, time and location of the next ACCESS gathering.</p>
+<dl id="event-details" hidden>
+<div><dt>Date</dt><dd id="event-date"></dd></div>
+<div><dt>Time</dt><dd id="event-time"></dd></div>
+<div><dt>Location</dt><dd id="event-location"></dd></div>
+</dl>
+<p id="event-note" hidden></p>
+<a id="rsvp" class="button" hidden>RSVP for this event</a>
+</section></main>
+<footer><div class="wrap">CBIM · Coming Back Initiative Movement<!-- Set this to the first publication year before launch. --><p class="copyright">© 2026 CBIM. All rights reserved.</p></div></footer>
+<script id="access-config" type="application/json">
+{
+  "published": false,
+  "title": "",
+  "date": "",
+  "timeEastern": "",
+  "location": "",
+  "note": "",
+  "rsvpUrl": ""
+}
+</script>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  let config;
+  try { config = JSON.parse(el('access-config').textContent); }
+  catch { return; }
+  if (!config || config.published !== true) return;
+  const clean = value => typeof value === 'string' ? value.trim() : '';
+  const date = clean(config.date);
+  const time = clean(config.timeEastern);
+  const location = clean(config.location);
+  if (!date || !time || !location) return;
+  el('event-title').textContent = clean(config.title) || 'Next ACCESS gathering';
+  el('event-date').textContent = date;
+  el('event-time').textContent = time + ' Eastern time';
+  el('event-location').textContent = location;
+  el('wait-note').hidden = true;
+  el('event-details').hidden = false;
+  const note = clean(config.note);
+  if (note) {
+    el('event-note').textContent = note;
+    el('event-note').hidden = false;
+  }
+  try {
+    const url = new URL(clean(config.rsvpUrl));
+    if (url.protocol === 'https:' && !url.username && !url.password) {
+      el('rsvp').href = url.href;
+      el('rsvp').hidden = false;
+    }
+  } catch { /* RSVP is optional. */ }
+})();
+</script>
+</body>
+</html>
