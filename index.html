@@ -51,7 +51,7 @@ h1{font-size:clamp(5rem,16vw,12rem)}h2{font-size:clamp(2.6rem,7vw,5rem)}
 @media(max-width:760px){.strip{grid-template-columns:1fr 1fr}.strip img{height:180px}}
 </style></head><body>
 <header><div class="wrap"><nav><a class="logo" href="#top" style="text-decoration:none">CBIM<small>COMING BACK INITIATIVE MOVEMENT</small></a>
-<div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#portal">My ACCESS</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
+<div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#portal">My ACCESS</a><a href="#feedback">Feedback</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
 
 <div class="hero" id="top"><img src="assets/pexels-8412365.jpg" alt="Worship singers and band leading a room in worship">
 <div class="hero-text"><div class="wrap"><p class="eyebrow">Coming Back Initiative Movement</p>
@@ -158,6 +158,23 @@ document.getElementById('p-devotion').textContent=pick(devotions);
 document.getElementById('p-playlist-name').textContent=pl[0];
 document.getElementById('p-playlist').href=pl[1];
 res.hidden=false;res.scrollIntoView({behavior:'smooth',block:'nearest'});});
+</script>
+
+<section id="feedback"><div class="wrap"><p class="eyebrow">Tell us</p><h2>Event feedback</h2>
+<p class="lead">Use your connect card code. No name needed. What did God do, and how can we serve you better next time?</p>
+<form id="feedback-form" style="display:grid;gap:1rem;max-width:720px">
+<input id="fb-code" placeholder="Guest code e.g. A-027" required style="padding:1rem;font-weight:900;text-transform:uppercase;border:3px solid var(--plum)">
+<label>How was ACCESS for you?<select id="fb-rating" style="display:block;width:100%;padding:1rem;margin-top:.4rem"><option>Life changing</option><option>Encouraging</option><option>Good</option><option>Okay</option><option>Not for me</option></select></label>
+<textarea id="fb-message" rows="5" placeholder="Your feedback, testimony, or prayer request..." style="padding:1rem;border:3px solid var(--plum)"></textarea>
+<label><input type="checkbox" id="fb-contact"> You may contact me about this</label>
+<button class="btn" type="submit" style="border:0;cursor:pointer">Send feedback</button>
+<p id="fb-note" class="small">This opens your email app addressed to cbim.access@gmail.com with your code and feedback filled in. Just press send.</p></form></div></section>
+<script>
+document.getElementById('feedback-form').addEventListener('submit',e=>{e.preventDefault();
+const code=document.getElementById('fb-code').value.trim().toUpperCase();
+if(!/^A-\d{3}$/.test(code)){document.getElementById('fb-note').textContent='Enter your code like A-027.';return}
+const body='Guest code: '+code+'\nHow was ACCESS: '+document.getElementById('fb-rating').value+'\n\n'+document.getElementById('fb-message').value+'\n\nContact me: '+(document.getElementById('fb-contact').checked?'Yes':'No');
+location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('ACCESS feedback '+code)+'&body='+encodeURIComponent(body);});
 </script>
 <section class="dark" id="partner"><div class="wrap"><p class="eyebrow">Partnership</p><h2>Build with us</h2>
 <p class="lead">Partner through prayer, venues, production, media, hospitality, finance, church collaboration, or by serving with your gift.</p>
