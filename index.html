@@ -35,11 +35,25 @@ summary{font-weight:800;cursor:pointer}
 footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(--gold)}
 .small{color:var(--muted);font-size:.92rem}.dark .small{color:#d8c2d4}
 @media(max-width:760px){.split{grid-template-columns:1fr}.links{display:none}.hero img{height:72vh}}
+
+/* lively editorial */
+body{font-family:Arial,Helvetica,sans-serif}h1,h2,h3,.logo{font-family:Arial Black,Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
+h1{font-size:clamp(5rem,16vw,12rem)}h2{font-size:clamp(2.6rem,7vw,5rem)}
+.eyebrow{background:var(--gold);color:var(--plum);display:inline-block;padding:.25rem .6rem;transform:rotate(-1deg)}
+.card{border:3px solid var(--plum);border-radius:0;box-shadow:8px 8px 0 var(--gold)}
+.dark .card{box-shadow:8px 8px 0 #f4ca9d55}
+.btn{border-radius:0;text-transform:uppercase;letter-spacing:.06em;box-shadow:5px 5px 0 #00000055}
+.hero img{filter:saturate(1.25) brightness(.72)}
+.marquee{background:var(--gold);color:var(--plum);overflow:hidden;white-space:nowrap;font-family:Arial Black,Arial;font-size:clamp(1.4rem,4vw,2.6rem);padding:.7rem 0;text-transform:uppercase}
+.marquee span{display:inline-block;animation:move 18s linear infinite}@keyframes move{to{transform:translateX(-50%)}}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0}.strip img{width:100%;height:280px;object-fit:cover;display:block}
+.issue{display:flex;justify-content:space-between;border-bottom:3px solid currentColor;padding-bottom:.6rem;text-transform:uppercase;font-weight:900}
+@media(max-width:760px){.strip{grid-template-columns:1fr 1fr}.strip img{height:180px}}
 </style></head><body>
 <header><div class="wrap"><nav><a class="logo" href="#top" style="text-decoration:none">CBIM<small>COMING BACK INITIATIVE MOVEMENT</small></a>
 <div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
 
-<div class="hero" id="top"><img src="assets/hero.webp" alt="Worship singers and band leading a room in worship">
+<div class="hero" id="top"><img src="assets/pexels-8412365.jpg" alt="Worship singers and band leading a room in worship">
 <div class="hero-text"><div class="wrap"><p class="eyebrow">Coming Back Initiative Movement</p>
 <h1>CBIM</h1>
 <p class="lead" style="font-family:Georgia,serif;font-size:clamp(1.6rem,4vw,2.6rem)">Presence before performance.</p>
@@ -47,7 +61,7 @@ footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(-
 <a class="btn" href="#events">ACCESS gathering</a><a class="btn ghost" href="#partner">Partner with us</a>
 </div></div></div>
 
-<section class="dark"><div class="wrap"><div class="pillars">
+<div class="marquee"><span>Come back ✦ Worship ✦ Encounter ✦ Renewal ✦ ACCESS ✦ Come back ✦ Worship ✦ Encounter ✦ Renewal ✦ ACCESS ✦&nbsp;</span></div><section class="dark"><div class="wrap"><div class="issue"><span>CBIM Issue №01</span><span>Presence / Oneness / Excellence</span></div><div class="pillars">
 <div><h3>Presence</h3><p>Before performance</p></div><div><h3>Oneness</h3><p>Before spotlight</p></div>
 <div><h3>Excellence</h3><p>As stewardship</p></div><div><h3>Worship</h3><p>As encounter</p></div></div></div></section>
 
@@ -55,7 +69,7 @@ footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(-
 <p class="eyebrow">For you</p><h2>A room prepared for you</h2>
 <p>Whether you feel close to God, distant, weary, curious, or simply drawn by the music, there is space for you here. You will not be asked to watch a performance. You will be invited to participate.</p>
 <p>From the moment you arrive, every song, prayer and moment is shaped to help you reflect, respond, surrender and encounter God personally.</p>
-</div><img src="assets/rehearsal.webp" alt="Musicians rehearsing together"></div>
+</div><img src="assets/pexels-7697339.jpg" alt="Musicians rehearsing together"></div>
 <div class="wrap grid">
 <article class="card"><p class="eyebrow">Vision</p><h3>You encounter God</h3><p>Our vision is a room where attention moves away from personalities and toward God, and where you can worship with freedom, depth and joy.</p></article>
 <article class="card"><p class="eyebrow">Mission</p><h3>A bridge back</h3><p>Our mission is to use contemporary music, creativity and multiple genres as a bridge for you: into worship, into the love of Jesus, and into spiritual encounter.</p></article>
@@ -82,14 +96,14 @@ footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(-
 <li><h3>6. Leave renewed</h3><p>Clear next steps, prayer support, and connection after the gathering.</p></li></ol>
 </div></section>
 
-<section><div class="wrap split"><img src="assets/prayer.webp" alt="People in intimate worship and prayer"><div>
+<section><div class="wrap split"><img src="assets/pexels-35494335.jpg" alt="People in intimate worship and prayer"><div>
 <p class="eyebrow">Why come</p><h2>Not a concert. An invitation.</h2>
 <p><strong>You participate:</strong> the whole room worships, not just the stage.</p>
 <p><strong>You are carried:</strong> a steady, sensitive band supports the room without overwhelming it.</p>
 <p><strong>You are welcomed:</strong> themed journeys and varied genres meet you where you are.</p>
 </div></div></section>
 
-<section class="alt" id="events"><div class="wrap"><p class="eyebrow">ACCESS · The gathering</p><h2 id="event-title">Next gathering to be announced</h2>
+<div class="strip"><img src="assets/pexels-9618876.jpg" alt="Attendee worshipping with hands raised"><img src="assets/pexels-7697339.jpg" alt="Room worshipping together"><img src="assets/pexels-8412365.jpg" alt="Worship gathering in colour and light"><img src="assets/pexels-35494335.jpg" alt="Guests responding in worship"></div><section class="alt" id="events"><div class="wrap"><p class="eyebrow">ACCESS · The gathering</p><h2 id="event-title">Next gathering to be announced</h2>
 <p id="wait-note">Your invitation is coming. Check back for date, time and location, and bring someone who needs to come back too.</p>
 <dl id="event-details" hidden><div><dt><strong>Date</strong></dt><dd id="event-date"></dd></div>
 <div><dt><strong>Time</strong></dt><dd id="event-time"></dd></div>
@@ -128,7 +142,7 @@ footer{background:#211222;color:#e9d8e6;padding:3rem 0 2rem}footer a{color:var(-
 
 <footer><div class="wrap"><p><strong>CBIM</strong> · Coming Back Initiative Movement</p>
 <p>Presence · Oneness · Excellence · Encounter</p>
-<p class="small">© 2026 CBIM. All rights reserved.</p></div></footer>
+<p class="small">© 2026 CBIM. All rights reserved. Photos: Pexels.</p></div></footer>
 
 <script id="access-config" type="application/json">
 {"published":false,"title":"","date":"","timeEastern":"","location":"","note":"","rsvpUrl":""}
