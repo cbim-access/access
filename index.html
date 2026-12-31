@@ -185,7 +185,7 @@ section.reveal{opacity:.55;filter:blur(1.5px)}
 <article class="card"><p class="eyebrow">For you</p><h3 id="p-title"></h3><p id="p-encouragement"></p></article>
 <article class="card"><p class="eyebrow">Prayer</p><p id="p-prayer"></p></article>
 <article class="card"><p class="eyebrow">Devotion</p><p id="p-devotion"></p></article>
-<article class="card"><p class="eyebrow">Playlist</p><h3 id="p-playlist-name"></h3><p><a id="p-playlist" class="btn" target="_blank" rel="noopener">Listen</a></p></article>
+<article class="card"><p class="eyebrow">Short playlist, under 1 hour</p><h3 id="p-playlist-name"></h3><p id="p-playlist-meta"></p><p style="display:flex;gap:.5rem;flex-wrap:wrap"><a id="p-playlist" class="btn" target="_blank" rel="noopener">Spotify</a><a id="p-convert" class="btn ghost" target="_blank" rel="noopener">YouTube / Deezer / Apple</a></p><p class="small">Convert opens TuneMyMusic: paste this playlist link to move it to YouTube, Deezer, Apple Music and more. A fresh short playlist is shuffled each time you open your ACCESS.</p></article>
 </div></div>
 <p class="small">Your code is a welcome key, not a password. Nothing personal is stored here.</p>
 </div></section>
@@ -204,17 +204,24 @@ const encouragements=[
 ['Come close again.','One honest step toward God is enough to begin.']];
 const prayers=['Lord, wash me, renew me, and restore the joy of Your salvation. Amen.','Father, quiet my heart and let Your presence be nearer than my fear. Amen.','Jesus, teach me to worship again with a clean heart and a willing spirit. Amen.','Holy Spirit, breathe on what feels dry and make me alive again. Amen.'];
 const devotions=['Read Psalm 51 slowly. Notice mercy before cleansing, and joy after surrender.','Read Psalm 42. Bring your honest questions to God, then speak hope to your soul.','Read Luke 15. The Father runs toward the returning child.','Read Isaiah 40:28-31. Wait on the Lord and receive renewed strength.'];
-const playlists=[['Thanksgiving','https://open.spotify.com/playlist/3d7CdYVc5mjvc9W1pnlrDq'],['VIBE CHECK','https://open.spotify.com/playlist/6RiErIoEByiFflJt8ryGHb'],['Lunging','https://open.spotify.com/playlist/2kzldzwh5A67Rpsl2AsVWn']];
-const en=pick(encouragements),pl=pick(playlists);
+const playlists=[{"name": "Thanksgiving 1", "mins": 49, "spotify": "https://open.spotify.com/playlist/3xc1QZAEfJ4sEMiwri6U7j"}, {"name": "Thanksgiving 2", "mins": 52, "spotify": "https://open.spotify.com/playlist/5mCy00xLXep3JN3GqZQqmv"}, {"name": "Thanksgiving 3", "mins": 35, "spotify": "https://open.spotify.com/playlist/55ohwaEzu7Ozd3eGVh6OtS"}, {"name": "VIBE CHECK 1", "mins": 53, "spotify": "https://open.spotify.com/playlist/74v8RfmdzVnM62R37AYIej"}, {"name": "VIBE CHECK 2", "mins": 54, "spotify": "https://open.spotify.com/playlist/40yOM7gHk8cVfNxMOqEedP"}, {"name": "VIBE CHECK 3", "mins": 54, "spotify": "https://open.spotify.com/playlist/3z4yCC7g15tswH7mzRUwEQ"}, {"name": "VIBE CHECK 4", "mins": 53, "spotify": "https://open.spotify.com/playlist/0NtJBIy3iNXK53Sxu5WjPY"}, {"name": "VIBE CHECK 5", "mins": 53, "spotify": "https://open.spotify.com/playlist/6AWWmCGruG5pGwmpeEorEK"}, {"name": "VIBE CHECK 6", "mins": 54, "spotify": "https://open.spotify.com/playlist/1JR4rRAiIMsjMgn1q56qB1"}, {"name": "Lunging 1", "mins": 52, "spotify": "https://open.spotify.com/playlist/1i9HqszSAFQMVkzz02tGOq"}, {"name": "Lunging 2", "mins": 50, "spotify": "https://open.spotify.com/playlist/2nBGiLg36WzdfhdY8EyJb8"}, {"name": "Lunging 3", "mins": 42, "spotify": "https://open.spotify.com/playlist/4i8Adp9LwwdyEYuSRnv7Yl"}, {"name": "Lunging 4", "mins": 54, "spotify": "https://open.spotify.com/playlist/6xQNtMFYfP22E9QEbwrVFC"}, {"name": "Lunging 5", "mins": 46, "spotify": "https://open.spotify.com/playlist/4CiFHGjrn9TQ8H8KMU5ykC"}, {"name": "Lunging 6", "mins": 51, "spotify": "https://open.spotify.com/playlist/5iImTyBo9D8tCHdaVLZkeQ"}, {"name": "Lunging 7", "mins": 35, "spotify": "https://open.spotify.com/playlist/5nBakvl7070NxhbUU260ZG"}, {"name": "CONTEND 1", "mins": 54, "spotify": "https://open.spotify.com/playlist/7caYTrtvN6q3hHtCx8dRja"}, {"name": "CONTEND 2", "mins": 45, "spotify": "https://open.spotify.com/playlist/1EUlyVrM46xKl2uDjye02e"}, {"name": "CONTEND 3", "mins": 50, "spotify": "https://open.spotify.com/playlist/2ldxsw7ne3qo6dTBWvcsaD"}, {"name": "CONTEND 4", "mins": 52, "spotify": "https://open.spotify.com/playlist/0i3XjqpYJG2M6beXlP0RK8"}, {"name": "CONTEND 5", "mins": 52, "spotify": "https://open.spotify.com/playlist/1tnpJNRTxOpDCohe7JWW9W"}, {"name": "CONTEND 6", "mins": 51, "spotify": "https://open.spotify.com/playlist/7pdQFcpIeUHOYXrsZfu0tf"}, {"name": "CONTEND 7", "mins": 52, "spotify": "https://open.spotify.com/playlist/21SPSGYO5tDPebuy4akUuY"}, {"name": "CONTEND 8", "mins": 40, "spotify": "https://open.spotify.com/playlist/7DZDvpZj94qbWJMYWgfjLV"}, {"name": "CONTEND 9", "mins": 53, "spotify": "https://open.spotify.com/playlist/36FJe3djAwLkw3XyXTc682"}, {"name": "CONTEND 10", "mins": 54, "spotify": "https://open.spotify.com/playlist/3BgdsfFQtg319XPlgWchIS"}];
+const en=pick(encouragements),pl=playlists[Math.floor(Math.random()*playlists.length)];
 document.getElementById('p-title').textContent=en[0];
 document.getElementById('p-encouragement').textContent=en[1]+' Welcome, '+code+'.';
 document.getElementById('p-prayer').textContent=pick(prayers);
 document.getElementById('p-devotion').textContent=pick(devotions);
-document.getElementById('p-playlist-name').textContent=pl[0];
-document.getElementById('p-playlist').href=pl[1];
+document.getElementById('p-playlist-name').textContent=pl.name;
+document.getElementById('p-playlist-meta').textContent=pl.mins+' minutes';
+document.getElementById('p-playlist').href=pl.spotify;
+document.getElementById('p-convert').href='https://www.tunemymusic.com/transfer';
 res.hidden=false;res.scrollIntoView({behavior:'smooth',block:'nearest'});});
 </script>
 
+
+<script>
+function formatCode(el){el.addEventListener('input',()=>{let v=el.value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(/^\d/.test(v))v='A'+v;if(v.length>1)v=v[0]+'-'+v.slice(1,4);el.value=v;});}
+formatCode(document.getElementById('guest-code'));formatCode(document.getElementById('fb-code'));
+</script>
 <section id="feedback"><div class="wrap"><p class="eyebrow">Tell us</p><h2>Event feedback</h2>
 <p class="lead">Use your connect card code. No name needed. What did God do, and how can we serve you better next time?</p>
 <form id="feedback-form" style="display:grid;gap:1rem;max-width:720px">
