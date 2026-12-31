@@ -104,7 +104,7 @@ header{background:linear-gradient(90deg,rgba(36,16,47,.48),rgba(74,32,96,.30))!i
 .card{color:#2b1035}
 .eyebrow{color:#2b1035!important}
 section.reveal{opacity:.55;filter:blur(1.5px)}
-</style></head><body>
+</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2b1035"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
 <header><div class="wrap"><nav><a class="logo" href="#top" style="text-decoration:none">CBIM<small>COMING BACK INITIATIVE MOVEMENT</small></a>
 <div class="links"><a href="#vision">Vision</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#portal">My ACCESS</a><a href="#feedback">Feedback</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></nav></div></header>
 
@@ -281,4 +281,4 @@ try{const u=new URL(clean(c.rsvpUrl));if(u.protocol==='https:'){el('rsvp').href=
 </script><script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
 document.querySelectorAll('section').forEach(el=>{el.classList.add('reveal');io.observe(el)});
-</script><nav class="dock" aria-label="Quick links"><a href="#events">ACCESS</a><a href="#portal">My ACCESS</a><a href="#feedback">Feedback</a><a href="#partner">Partner</a></nav></body></html>
+</script><nav class="dock" aria-label="Quick links"><a href="#events">ACCESS</a><a href="#portal">My ACCESS</a><a href="#feedback">Feedback</a><a href="#partner">Partner</a></nav><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>
