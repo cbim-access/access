@@ -228,7 +228,8 @@ res.hidden=false;res.scrollIntoView({behavior:'smooth',block:'nearest'});});
 document.getElementById('feedback-form').addEventListener('submit',e=>{e.preventDefault();
 const code=document.getElementById('fb-code').value.trim().toUpperCase();
 if(!/^A-\d{3}$/.test(code)){document.getElementById('fb-note').textContent='Enter your code like A-027.';return}
-const body='Guest code: '+code+'\nHow was ACCESS: '+document.getElementById('fb-rating').value+'\n\n'+document.getElementById('fb-message').value+'\n\nContact me: '+(document.getElementById('fb-contact').checked?'Yes':'No');
+const msg=document.getElementById('fb-message').value.trim()||'One moment that stayed with me was...\n\nI felt...\n\nNext time, it would help if...\n\nPlease pray with me about...';
+const body='Hello CBIM team,\n\nThank you for ACCESS. Here is my feedback:\n\nGuest code: '+code+'\nHow was ACCESS for me: '+document.getElementById('fb-rating').value+'\n\n'+msg+'\n\nYou may contact me about this: '+(document.getElementById('fb-contact').checked?'Yes':'No')+'\n\nThank you for preparing a room for encounter.';
 location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('ACCESS feedback '+code)+'&body='+encodeURIComponent(body);});
 </script>
 <section class="dark" id="partner"><div class="wrap"><p class="eyebrow">Partnership</p><h2>Build with us</h2>
@@ -239,7 +240,7 @@ location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('ACCESS
 <div class="card"><h3>Serve</h3><p>Singers, musicians, production, communications, logistics and guest experience.</p></div>
 <div class="card"><h3>Give</h3><p>Support rehearsals, production, hospitality and future gatherings.</p></div>
 </div>
-<p><a class="btn" href="mailto:cbim.access@gmail.com?subject=CBIM%20ACCESS%20Partnership">Start a partnership conversation</a></p>
+<p><a class="btn" href="mailto:cbim.access@gmail.com?subject=CBIM%20ACCESS%20Partnership&body=Hello%20CBIM%20team%2C%0A%0AI%20would%20like%20to%20partner%20with%20CBIM%20/%20ACCESS.%0A%0AMy%20name%3A%0ACity%3A%0AChurch%20or%20organisation%20%28if%20any%29%3A%0AI%20can%20partner%20through%3A%20prayer%20/%20hosting%20/%20serving%20/%20giving%20/%20media%20/%20production%20/%20hospitality%0AA%20little%20about%20my%20gift%20or%20idea%3A%0A%0ABest%20way%20to%20reach%20me%3A%0A%0AThank%20you.">Start a partnership conversation</a></p>
 </div></section>
 
 
@@ -251,7 +252,7 @@ location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('ACCESS
 </div></section>
 
 <section id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Come back with us</h2>
-<p>Questions about attending, prayer, partnership or hosting? Email us at <a href="mailto:cbim.access@gmail.com">cbim.access@gmail.com</a>.</p>
+<p>Questions about attending, prayer, partnership or hosting? Email us at <a href="mailto:cbim.access@gmail.com?subject=Question%20about%20CBIM%20/%20ACCESS&body=Hello%20CBIM%20team%2C%0A%0AI%20have%20a%20question%20about%20ACCESS.%0A%0AMy%20question%3A%0A%0AGuest%20code%20%28if%20I%20have%20one%29%3A%0AName%20%28optional%29%3A%0A%0AThank%20you.">cbim.access@gmail.com</a>.</p>
 </div></section>
 
 <footer><div class="wrap"><p><strong>CBIM</strong> · Coming Back Initiative Movement</p>
