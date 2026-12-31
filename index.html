@@ -225,7 +225,7 @@ formatCode(document.getElementById('guest-code'));formatCode(document.getElement
 <section id="connectivity" class="reveal"><p class="eyebrow">At ACCESS</p><h2>You're welcome here.</h2><div class="grid">
 <article class="card"><h3>Welcome wristband</h3><p>Take one at the door, a keepsake for everyone. ACCESS | You're welcome here.</p></article>
 <article class="card"><h3>Pick a song</h3><p>While you wait, vote for the John Elive song you'd most like released next.</p><p><button class="btn vote" data-song="GRACE">GRACE</button> <button class="btn vote" data-song="Next release">Next release</button></p><p id="vote-msg"></p></article>
-<article class="card"><h3>Blessing exchange</h3><p>Write a short blessing, leave it in the basket, take one on your way out. Nobody has to bring or buy anything.</p></article>
+
 <article class="card"><h3>Connect card</h3><p>Optional, no name or phone needed. Keep your code, show it each visit. At three visits, a quiet thank-you.</p><p><a class="btn" href="#portal">My ACCESS</a></p></article>
 </div></section>
 <script>document.querySelectorAll('.vote').forEach(b=>b.onclick=()=>{localStorage.setItem('cbim-vote',b.dataset.song);document.getElementById('vote-msg').textContent='Vote saved: '+b.dataset.song;location.href='mailto:cbim.access@gmail.com?subject='+encodeURIComponent('Song vote')+'&body='+encodeURIComponent('My vote: '+b.dataset.song)});</script><section id="feedback"><div class="wrap"><p class="eyebrow">Tell us</p><h2>Event feedback</h2>
