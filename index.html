@@ -198,7 +198,7 @@ section.reveal{opacity:.55;filter:blur(1.5px)}
 document.getElementById('portal-form').addEventListener('submit',e=>{e.preventDefault();
 const code=document.getElementById('guest-code').value.trim().toUpperCase();
 const err=document.getElementById('portal-error'),res=document.getElementById('portal-result');
-if(!/^A-\d{3}$/.test(code)){err.textContent='Enter your code like A-027.';res.hidden=true;return}
+const ACTIVE=['A-392'];if(!ACTIVE.includes(code)){err.textContent='This code is not active yet.';res.hidden=true;return}
 err.textContent='';let visits=1;try{const k='access-visits-'+code;visits=(parseInt(localStorage.getItem(k)||'0')+1);localStorage.setItem(k,visits);}catch(e){} let h=visits*7919;for(const c of code)h=(h*31+c.charCodeAt(0))>>>0;
 const pick=a=>a[h%a.length];
 const encouragements=[
